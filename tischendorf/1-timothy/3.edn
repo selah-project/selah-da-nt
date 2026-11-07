@@ -1,0 +1,254 @@
+{:lang :da,
+ :book :1-timothy,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-12T17:53:41.232111117Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-12T17:53:41.232111117Z",
+  2 "2026-10-12T17:53:41.232111117Z",
+  3 "2026-10-12T17:53:41.232111117Z",
+  4 "2026-10-12T17:53:41.232111117Z",
+  5 "2026-10-12T17:53:41.232111117Z",
+  6 "2026-10-12T17:53:41.232111117Z",
+  7 "2026-10-12T17:53:41.232111117Z",
+  8 "2026-10-12T17:53:41.232111117Z",
+  9 "2026-10-12T17:53:41.232111117Z",
+  10 "2026-10-12T17:53:41.232111117Z",
+  11 "2026-10-12T17:53:41.232111117Z",
+  12 "2026-10-12T17:53:41.232111117Z",
+  13 "2026-10-12T17:53:41.232111117Z",
+  14 "2026-10-12T17:53:41.232111117Z",
+  15 "2026-10-12T17:53:41.232111117Z",
+  16 "2026-10-12T17:53:41.232111117Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πιστὸς" "Trofast"]
+   ["ὁ" "den"]
+   ["λόγος·" "sætning"]
+   ["εἴ" "hvis"]
+   ["τις" "nogen"]
+   ["ἐπισκοπῆς" "tilsynsgerningens"]
+   ["ὀρέγεται," "træker efter"]
+   ["καλοῦ" "godt"]
+   ["ἔργου" "virke"]
+   ["ἐπιθυμεῖ." "længes efter"]],
+  2
+  [["δεῖ" "er det nødvendigt"]
+   ["οὖν" "altså"]
+   ["τὸν" "den"]
+   ["ἐπίσκοπον" "tilsynsmand"]
+   ["ἀνεπίλημπτον" "uklandelig"]
+   ["εἶναι," "at være"]
+   ["μιᾶς" "éns"]
+   ["γυναικὸς" "kones"]
+   ["ἄνδρα," "mand"]
+   ["νηφάλιον," "ædruelig"]
+   ["σώφρονα," "besindig"]
+   ["κόσμιον," "velordnet"]
+   ["φιλόξενον," "gæstfri"]
+   ["διδακτικόν," "vel-skikket til at lære andre"]],
+  3
+  [["μὴ" "ikke"]
+   ["πάροινον," "vinhangiven"]
+   ["μὴ" "ikke"]
+   ["πλήκτην," "slagsbror"]
+   ["ἀλλὰ" "men"]
+   ["ἐπιεικῆ," "mild"]
+   ["ἄμαχον," "fredelig"]
+   ["ἀφιλάργυρον," "ikke pengekær"]],
+  4
+  [["τοῦ" "sin"]
+   ["ἰδίου" "egen"]
+   ["οἴκου" "husstand"]
+   ["καλῶς" "godt"]
+   ["προϊστάμενον," "forspændt"]
+   ["τέκνα" "børn"]
+   ["ἔχοντα" "havende"]
+   ["ἐν" "i"]
+   ["ὑποταγῇ" "lydighed"]
+   ["μετὰ" "med"]
+   ["πάσης" "al"]
+   ["σεμνότητος·" "værdighed"]],
+  5
+  [["εἰ" "hvis"]
+   ["δέ" "men"]
+   ["τις" "nogen"]
+   ["τοῦ" "sin"]
+   ["ἰδίου" "egen"]
+   ["οἴκου" "husstand"]
+   ["προστῆναι" "at stå i spidsen for"]
+   ["οὐκ" "ikke"]
+   ["οἶδεν," "ved"]
+   ["πῶς" "hvordan"]
+   ["ἐκκλησίας" "menighedens"]
+   ["θεοῦ" "Guds"]
+   ["ἐπιμελήσεται;" "vil han sørge for"]],
+  6
+  [["μὴ" "ikke"]
+   ["νεόφυτον," "nyplanteret"]
+   ["ἵνα" "for at"]
+   ["μὴ" "ikke"]
+   ["τυφωθεὶς" "opblæst"]
+   ["εἰς" "i"]
+   ["κρίμα" "dom"]
+   ["ἐμπέσῃ" "falder han"]
+   ["τοῦ" "djævelens"]
+   ["διαβόλου." "snden"]],
+  7
+  [["δεῖ" "er det nødvendigt"]
+   ["δὲ" "men"]
+   ["καὶ" "også"]
+   ["μαρτυρίαν" "vidnesbyrd"]
+   ["καλὴν" "godt"]
+   ["ἔχειν" "at have"]
+   ["ἀπὸ" "fra"]
+   ["τῶν" "dem"]
+   ["ἔξωθεν," "udenfra"]
+   ["ἵνα" "for at"]
+   ["μὴ" "ikke"]
+   ["εἰς" "i"]
+   ["ὀνειδισμὸν" "spottelse"]
+   ["ἐμπέσῃ" "falder han"]
+   ["καὶ" "og"]
+   ["παγίδα" "snare"]
+   ["τοῦ" "djævelens"]
+   ["διαβόλου." "snden"]],
+  8
+  [["διακόνους" "menighedstjenere"]
+   ["ὡσαύτως" "ligeledes"]
+   ["σεμνούς," "ærbare"]
+   ["μὴ" "ikke"]
+   ["διλόγους," "tosprogede"]
+   ["μὴ" "ikke"]
+   ["οἴνῳ" "vin"]
+   ["πολλῷ" "meget"]
+   ["προσέχοντας," "givende agt på"]
+   ["μὴ" "ikke"]
+   ["αἰσχροκερδεῖς," "skidt vindskibelige"]],
+  9
+  [["ἔχοντας" "havende"]
+   ["τὸ" "det"]
+   ["μυστήριον" "mysterium"]
+   ["τῆς" "troens"]
+   ["πίστεως" "med"]
+   ["ἐν" "ren"]
+   ["καθαρᾷ" "samvittighed"]
+   ["συνειδήσει." "i"]],
+  10
+  [["καὶ" "og"]
+   ["οὗτοι" "disse"]
+   ["δὲ" "men"]
+   ["δοκιμαζέσθωσαν" "skal prøves"]
+   ["πρῶτον," "først"]
+   ["εἶτα" "derpå"]
+   ["διακονείτωσαν" "skal de tjene"]
+   ["ἀνέγκλητοι" "uklandelige"]
+   ["ὄντες." "værende"]],
+  11
+  [["γυναῖκας" "kvinder"]
+   ["ὡσαύτως" "ligeledes"]
+   ["σεμνάς," "ærbare"]
+   ["μὴ" "ikke"]
+   ["διαβόλους," "bakvaskiske"]
+   ["νηφαλίους," "ædruelige"]
+   ["πιστὰς" "trofaste"]
+   ["ἐν" "i"]
+   ["πᾶσιν." "alt"]],
+  12
+  [["διάκονοι" "Menighedstjenere"]
+   ["ἔστωσαν" "skal være"]
+   ["μιᾶς" "éns"]
+   ["γυναικὸς" "kones"]
+   ["ἄνδρες," "mænd"]
+   ["τέκνων" "børn"]
+   ["καλῶς" "godt"]
+   ["προϊστάμενοι" "forspændte"]
+   ["καὶ" "og"]
+   ["τῶν" "deres"]
+   ["ἰδίων" "egne"]
+   ["οἴκων·" "huse"]],
+  13
+  [["οἱ" "de"]
+   ["γὰρ" "for"]
+   ["καλῶς" "vel"]
+   ["διακονήσαντες" "har tjent"]
+   ["βαθμὸν" "trin"]
+   ["ἑαυτοῖς" "sig selv"]
+   ["καλὸν" "godt"]
+   ["περιποιοῦνται" "erhverver"]
+   ["καὶ" "og"]
+   ["πολλὴν" "meget"]
+   ["παρρησίαν" "frimodighed"]
+   ["ἐν" "i"]
+   ["πίστει" "tro"]
+   ["τῇ" "den"]
+   ["ἐν" "i"]
+   ["Χριστῷ" "Kristus"]
+   ["Ἰησοῦ." "Jesus"]],
+  14
+  [["Ταῦτά" "Dette"]
+   ["σοι" "dig"]
+   ["γράφω," "skriver jeg"]
+   ["ἐλπίζων" "i håb om"]
+   ["ἐλθεῖν" "at komme"]
+   ["πρὸς" "til"]
+   ["σὲ" "dig"]
+   ["τάχιον·" "snarere"]],
+  15
+  [["ἐὰν" "hvis"]
+   ["δὲ" "men"]
+   ["βραδύνω," "drøjer jeg"]
+   ["ἵνα" "for at"]
+   ["εἰδῇς" "du skal vide"]
+   ["πῶς" "hvordan"]
+   ["δεῖ" "det er nødvendigt"]
+   ["ἐν" "i"]
+   ["οἴκῳ" "Guds hus"]
+   ["θεοῦ" "Guds"]
+   ["ἀναστρέφεσθαι," "at færdes"]
+   ["ἥτις" "den som"]
+   ["ἐστὶν" "er"]
+   ["ἐκκλησία" "menighed"]
+   ["θεοῦ" "Guds"]
+   ["ζῶντος," "levende"]
+   ["στῦλος" "søjle"]
+   ["καὶ" "og"]
+   ["ἑδραίωμα" "grundvold"]
+   ["τῆς" "sandhedens"]
+   ["ἀληθείας." "sandhed"]],
+  16
+  [["καὶ" "Og"]
+   ["ὁμολογουμένως" "ubestridt"]
+   ["μέγα" "stor"]
+   ["ἐστὶν" "er"]
+   ["τὸ" "det"]
+   ["τῆς" "gudsfrygtens"]
+   ["εὐσεβείας" "gudsfrygt"]
+   ["μυστήριον·" "mysterium"]
+   ["ὃς" "han som"]
+   ["ἐφανερώθη" "åbenbarede sig"]
+   ["ἐν" "i"]
+   ["σαρκί," "kød"]
+   ["ἐδικαιώθη" "blev retfærdiggjort"]
+   ["ἐν" "i"]
+   ["πνεύματι," "Ånd"]
+   ["ὤφθη" "blev set"]
+   ["ἀγγέλοις," "af engle"]
+   ["ἐκηρύχθη" "blev prædiket"]
+   ["ἐν" "blandt"]
+   ["ἔθνεσιν," "hedninger"]
+   ["ἐπιστεύθη" "blev troet"]
+   ["ἐν" "i"]
+   ["κόσμῳ," "verden"]
+   ["ἀνελήμφθη" "blev optaget"]
+   ["ἐν" "i"]
+   ["δόξῃ." "herlighed"]]}}
